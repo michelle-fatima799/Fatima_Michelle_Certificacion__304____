@@ -1,0 +1,3 @@
+nombre:,cecilia
+grupo:,304
+promedio:,7.8
